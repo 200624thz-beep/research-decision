@@ -1,5 +1,9 @@
 # Research Decision · 科研决策与独立判断
-
+[![Tests](https://github.com/200624thz-beep/research-decision/actions/workflows/verify.yml/badge.svg)](https://github.com/200624thz-beep/research-decision/actions/workflows/verify.yml)
+[![Release](https://img.shields.io/github/v/release/200624thz-beep/research-decision)](https://github.com/200624thz-beep/research-decision/releases)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-blue)
+![Agent Skills](https://img.shields.io/badge/Agent-Skills-purple)
+![Research](https://img.shields.io/badge/Research-Evidence--Based-success)
 [English](README.en.md) · **v1.1.0** · Codex / Claude Code / Google Antigravity / WorkBuddy
 
 一个帮助你复核研究设计、统计分析和审稿意见的 AI 技能。它要求助手用相同标准比较方案，查找反证，说明哪些证据会改变原建议。
