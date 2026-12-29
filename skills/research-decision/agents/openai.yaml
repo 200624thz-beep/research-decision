@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Decision | 科研决策"
+  short_description: "独立评估研究方法和证据，识别错误假设，说明何时应维持或更新建议"
+  default_prompt: "用 $research-decision 审查我的科研决策，遇到实质反驳时用 $nature-academic-search 检索正反证据，指出最有力的反例和足以改变建议的条件。"
