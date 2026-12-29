@@ -22,7 +22,7 @@
 
 ## 可选的本地 CSV 核查
 
-在安装后的技能目录执行 `python3 scripts/audit_units.py 文件.csv`。需要 Python 3.9 或以上，仅用标准库。使用匿名 ID。输入为已选入各项分析的长表，每行对应一条结果与一个来源的关联。
+在安装后的技能目录执行 `python3 scripts/audit_units.py "文件.csv"`。Windows PowerShell 可用 `py -3 .\scripts\audit_units.py "文件.csv"`。需要 Python 3.9 或以上，仅用标准库。使用匿名 ID。输入为已选入各项分析的长表，每行对应一条结果与一个来源的关联。
 
 ```csv
 report_id,study_id,cohort_id,synthesis_id,result_id
