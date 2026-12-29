@@ -1,5 +1,9 @@
 # Research Decision
-
+[![Tests](https://github.com/200624thz-beep/research-decision/actions/workflows/verify.yml/badge.svg)](https://github.com/200624thz-beep/research-decision/actions/workflows/verify.yml)
+[![Release](https://img.shields.io/github/v/release/200624thz-beep/research-decision)](https://github.com/200624thz-beep/research-decision/releases)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-blue)
+![Agent Skills](https://img.shields.io/badge/Agent-Skills-purple)
+![Research](https://img.shields.io/badge/Research-Evidence--Based-success)
 [简体中文](README.md) · [Installer source](https://github.com/200624thz-beep/research-decision/archive/refs/heads/main.zip) · [Standalone skill ZIP](https://github.com/200624thz-beep/research-decision/raw/refs/heads/main/downloads/research-decision.zip)
 
 An Agent Skill for researchers who want to check a method, challenge an interpretation or respond to a reviewer. It asks the assistant to evaluate alternatives against the same criteria, look for counterevidence and explain what would change its recommendation.
