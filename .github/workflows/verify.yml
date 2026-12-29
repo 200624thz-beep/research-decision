@@ -1,0 +1,33 @@
+name: Verify installers
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+
+    runs-on: ${{ matrix.os }}
+
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Test local CSV audit and native installer
+        run: python -B -m unittest discover -s tests -v
+
+      - name: Test PowerShell 7 too
+        if: runner.os == 'Windows'
+        env:
+          TEST_POWERSHELL: pwsh.exe
+        run: python -B -m unittest discover -s tests -p test_install.py -v
